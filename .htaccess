@@ -1,0 +1,7 @@
+﻿RewriteEngine On
+RewriteBase /
+
+# Route everything through router.php (which maps to frontend/backend)
+RewriteCond %{REQUEST_FILENAME} !-f [OR]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ router.php [L]
